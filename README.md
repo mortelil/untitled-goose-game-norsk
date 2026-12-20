@@ -9,7 +9,7 @@ Lag ugagn med norsk oppgaveliste, opplæring og menyer. Du kan bytte språk uten
 **Spillutgave** · Steam-bygg 6172342 · Windows x64 eller Windows-utgaven via Proton på Linux.<br>
 **Alt du trenger følger med** · Installatøren inkluderer BepInEx og oversettelsen. Du trenger ikke installere Python eller andre verktøy selv.
 
-![Untitled Goose Game – Valg mellom én og to spillere](skjermbilde.png)
+![Untitled Goose Game – norsk opplæring: «hold inne Ctrl for å bøye deg fram»](skjermbilde.png)
 
 ## Slik kommer du i gang
 
