@@ -7,6 +7,8 @@ Lag ugagn med norsk oppgaveliste, opplæring og menyer. Du kan bytte språk uten
 **Spillutgave** · Steam · Windows x64 eller Proton<br>
 **Du trenger** · Steam 1.1.4 (bygg 6172342), Python 3.9 eller nyere og [BepInEx 5.4.23.2 x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2).
 
+![Untitled Goose Game – Valg mellom én og to spillere](skjermbilde.png)
+
 ## Slik kommer du i gang
 
 1. [Sett opp BepInEx](sprakvalg/LESMEG.md) i mappa med `Untitled.exe`. Start og lukk spillet én gang.
