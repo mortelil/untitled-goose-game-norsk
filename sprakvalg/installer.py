@@ -51,7 +51,7 @@ def main():
           "Feil spillmappe eller spillversjon.")
     raw = (tables/"english.json").read_bytes()
     check(sha256(raw).hexdigest()==data["original"],
-          "Ukjent english.json. Avinstaller eventuell gammel patch først.")
+          "Ukjent english.json. Tillegget krever originalfila fra Steam-bygg 6172342.")
     result = norsk(raw, data)
     check(sha256(result).hexdigest()==data["bygg"], "Norsk fil avviker fra bygget.")
     check(not dll.exists() and not nb.exists(), "Filer finnes allerede. Ingenting overskrives.")

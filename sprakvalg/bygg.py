@@ -43,7 +43,7 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
         app.write("installer.py","__main__.py")
         app.write(dll,dll.name)
         app.writestr("nb.json",json.dumps(data,ensure_ascii=False))
-    with zipfile.ZipFile(out/"untitled-goose-game-norsk-v0.2.0.zip","w",zipfile.ZIP_DEFLATED) as package:
+    with zipfile.ZipFile(out/"untitled-goose-game-norsk-v0.2.1.zip","w",zipfile.ZIP_DEFLATED) as package:
         package.write(work/"Sprakvalg.pyz","Sprakvalg.pyz")
         package.write("LESMEG.md")
         for name in ["LICENSE","LICENSES/CC0-1.0.txt","LICENSES/MIT.txt"]:

@@ -6,7 +6,7 @@ For å rette selv, åpne [bokmaal.json](bokmaal.json), søk etter teksten med Ct
 
 ## Bygg fra ren kopi
 
-For **v0.2.0** følger du [byggestegene for språkvalget](sprakvalg/TEST.md). Stegene nedenfor gjelder den gamle patchen v0.1.0.
+For **v0.2.1** følger du [byggestegene for språkvalget](sprakvalg/TEST.md). Stegene nedenfor gjelder den gamle patchen v0.1.0.
 
 Pakk ut kildekoden. Opprett mappa `original` i prosjektroten og legg en kopi av spillets uendrede `english.json` der. Mappa er utelatt fra Git. Ikke legg ved originalen i en pull request.
 

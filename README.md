@@ -1,19 +1,19 @@
 # 🇳🇴 Untitled Goose Game – Norsk oversettelse
 
-[Last ned v0.2.0 – ZIP med eget språkvalg](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.2.0/untitled-goose-game-norsk-v0.2.0.zip)
+[Last ned v0.2.1 – ZIP med eget språkvalg](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.2.1/untitled-goose-game-norsk-v0.2.1.zip)
 
 Velg **Norsk bokmål** direkte i spillets språkmeny. Du kan bytte tilbake til engelsk eller et av de 13 andre originalspråkene uten omstart. Menyer, oppgaver, opplæring og rulletekst er oversatt. Av 332 korrekturleste felt er 315 endret og 17 bevisst beholdt.
 
-På [utgivelsessiden for v0.2.0](https://github.com/mortelil/untitled-goose-game-norsk/releases/tag/v0.2.0) velger du **untitled-goose-game-norsk-v0.2.0.zip**. GitHubs «Source code» er for bidragsytere.
+På [utgivelsessiden for v0.2.1](https://github.com/mortelil/untitled-goose-game-norsk/releases/tag/v0.2.1) velger du **untitled-goose-game-norsk-v0.2.1.zip**. GitHubs «Source code» er for bidragsytere.
 
 ## Installasjon
 
 1. Du trenger Steam 1.1.4, bygg 6172342 for Windows x64 eller Proton, Python 3.9+ og BepInEx 5.4.23.2 x64. Lukk spillet. Finn spillmappa via **Manage → Browse local files** i Steam. Bruk skrivebordsmodus på Steam Deck.
-2. Ta en ekstra kopi av `Untitled_Data/StreamingAssets/StringTables/english.json`. Har du [den gamle patchen](https://github.com/mortelil/untitled-goose-game-norsk/releases/tag/v0.1.0), avinstaller den først. Den nye versjonen trenger original engelsk.
+2. Ta en ekstra kopi av `Untitled_Data/StreamingAssets/StringTables/english.json`.
 3. Følg [veiledningen for BepInEx, installasjon og avinstallasjon](sprakvalg/LESMEG.md). ZIP-fila inneholder språktillegget. BepInEx installeres separat.
 4. Velg **Options → Language → Norsk bokmål**. Se etter «Begynn» og «Innstillinger».
 
-Avinstaller med pakken du brukte før du oppgraderer. Ta vare på den. Tillegget endrer ingen lagringsfiler. Hvis en spilloppdatering gjør filene inkompatible, vent på en ny versjon.
+Ta vare på pakken til avinstallasjon. Tillegget endrer ingen lagringsfiler. Hvis en spilloppdatering gjør filene inkompatible, vent på en ny versjon.
 
 ## Hva er testet?
 

@@ -1,8 +1,12 @@
 # Endringer
 
+## v0.2.1
+
+Forenklet installasjonsveiledning og tydeligere feilmelding ved feil språkfil. Språktillegget og oversettelsen er uendret.
+
 ## v0.2.0
 
-Forhåndsversjon med norsk som eget språkvalg via BepInEx. Alle originalspråk beholdes. Samme norske tekst som i v0.1.0. Avinstaller v0.1.0 før oppgradering.
+Forhåndsversjon med norsk som eget språkvalg via BepInEx. Alle originalspråk beholdes. Samme norske tekst som i v0.1.0.
 
 ## v0.1.0
 
