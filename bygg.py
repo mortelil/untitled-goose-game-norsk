@@ -65,7 +65,7 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
 archive = out/'untitled-goose-game-norsk-v0.1.0.zip'
 with zipfile.ZipFile(archive,'w') as z:
     add(z,patch.name,patch.read_bytes())
-    for name in ['LESMEG.txt','LICENSE','LICENSES/MIT.txt','LICENSES/CC0-1.0.txt']:
+    for name in ['LESMEG.txt','LICENSE']:
         add(z,name,Path(name).read_bytes())
 (out/'SHA256SUMS.txt').write_bytes((sha(archive.read_bytes())+'  '+archive.name+'\n').encode())
 print(len(changes),'endringer. Norsk fil',sha(built))

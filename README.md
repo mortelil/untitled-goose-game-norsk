@@ -1,28 +1,21 @@
-# 🇳🇴 Untitled Goose Game – Norsk oversettelse
+# Untitled Goose Game på norsk
 
-[Last ned v0.2.1 – ZIP med eget språkvalg](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.2.1/untitled-goose-game-norsk-v0.2.1.zip)
+**[Last ned norsk bokmål (ZIP)](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.2.1/untitled-goose-game-norsk-v0.2.1.zip)** · [Installasjonsveiledning](sprakvalg/LESMEG.md) · [Alle spill](https://github.com/mortelil/spill-pa-norsk)
 
-Velg **Norsk bokmål** direkte i spillets språkmeny. Du kan bytte tilbake til engelsk eller et av de 13 andre originalspråkene uten omstart. Menyer, oppgaver, opplæring og rulletekst er oversatt. Av 332 korrekturleste felt er 315 endret og 17 bevisst beholdt.
+Lag ugagn med norsk oppgaveliste, opplæring og menyer. Du kan bytte språk uten omstart.
 
-På [utgivelsessiden for v0.2.1](https://github.com/mortelil/untitled-goose-game-norsk/releases/tag/v0.2.1) velger du **untitled-goose-game-norsk-v0.2.1.zip**. GitHubs «Source code» er for bidragsytere.
+**Spillutgave** · Steam · Windows x64 eller Proton<br>
+**Du trenger** · Steam 1.1.4 (bygg 6172342), Python 3.9 eller nyere og [BepInEx 5.4.23.2 x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2).
 
-## Installasjon
+## Slik kommer du i gang
 
-1. Du trenger Steam 1.1.4, bygg 6172342 for Windows x64 eller Proton, Python 3.9+ og BepInEx 5.4.23.2 x64. Lukk spillet. Finn spillmappa via **Manage → Browse local files** i Steam. Bruk skrivebordsmodus på Steam Deck.
-2. Ta en ekstra kopi av `Untitled_Data/StreamingAssets/StringTables/english.json`.
-3. Følg [veiledningen for BepInEx, installasjon og avinstallasjon](sprakvalg/LESMEG.md). ZIP-fila inneholder språktillegget. BepInEx installeres separat.
-4. Velg **Options → Language → Norsk bokmål**. Se etter «Begynn» og «Innstillinger».
+1. [Sett opp BepInEx](sprakvalg/LESMEG.md) i mappa med `Untitled.exe`. Start og lukk spillet én gang.
+2. Pakk ut ZIP-fila og åpne en terminal i den utpakkede mappa.
+3. Kjør `python3 Sprakvalg.pyz installer "/sti/til/Untitled Goose Game"` med stien til spillmappa. På Windows bruker du `py -3` i stedet for `python3`.
+4. Start spillet og velg **Options → Language → Norsk bokmål**.
 
-Ta vare på pakken til avinstallasjon. Tillegget endrer ingen lagringsfiler. Hvis en spilloppdatering gjør filene inkompatible, vent på en ny versjon.
+## Hjelp og bidrag
 
-## Hva er testet?
+[Meld en feil](https://github.com/mortelil/untitled-goose-game-norsk/issues/new/choose) · [Foreslå en rettelse](CONTRIBUTING.md) · [Språkguide](TRANSLATION_GUIDE.md)
 
-Dette er en forhåndsversjon. Alle 15 språk, omstart og avinstallasjon er testet i en isolert spillkopi under Wine fra Proton uten grafikk. Vanlig menybetjening, visuell plassering, Windows og fysisk Steam Deck gjenstår. Se [testene](sprakvalg/TEST.md).
-
-[Meld fra om manglende bokstaver eller andre feil](https://github.com/mortelil/untitled-goose-game-norsk/issues/new/choose) eller [foreslå en rettelse](CONTRIBUTING.md).
-
-## Rettigheter
-
-Dette er en uoffisiell fanoversettelse av [spillet fra House House, utgitt av Panic](https://goose.game/). Rettighetene til spillet og originalteksten tilhører sine respektive rettighetshavere. [MIT og CC0](LICENSE) omfatter bare egne bidrag og gir ingen ytterligere rettigheter til originalverket. Prosjektet leveres uten garanti. Ansvar fraskrives så langt gjeldende lov tillater.
-
-Se [Steams abonnementsavtale](https://store.steampowered.com/subscriber_agreement/) og [House Houses regler for fankunst og varer](https://goose.game/fan-art/). Sistnevnte gir ingen generell tillatelse til fanoversettelser.
+Uoffisiell fanoversettelse. [Rettigheter og ansvar](LICENSE)

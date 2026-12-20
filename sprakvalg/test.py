@@ -19,7 +19,7 @@ with tempfile.TemporaryDirectory(dir="dist") as directory:
     root=Path(directory).resolve()
     with zipfile.ZipFile("dist/untitled-goose-game-norsk-v0.2.1.zip") as z:
         assert z.testzip() is None
-        assert set(z.namelist())=={"LESMEG.md","LICENSE","LICENSES/MIT.txt","LICENSES/CC0-1.0.txt","Sprakvalg.pyz"}
+        assert set(z.namelist())=={"LESMEG.md","LICENSE","Sprakvalg.pyz"}
         z.extractall(root)
     app=root/"Sprakvalg.pyz"
     with zipfile.ZipFile(app) as z:

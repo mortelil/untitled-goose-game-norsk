@@ -24,7 +24,6 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
     work = Path(tmp).resolve()
     for name in ["bygg.py","patch.py","bokmaal.json","LICENSE","LESMEG.txt"]:
         shutil.copy(repo/name, work)
-    shutil.copytree(repo/"LICENSES",work/"LICENSES")
     subprocess.run([sys.executable,"bygg.py",english],cwd=work,check=True)
     with zipfile.ZipFile(work/"dist/Gaas-nb.pyz") as old:
         data = json.loads(old.read("nb.json"))
@@ -46,5 +45,5 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
     with zipfile.ZipFile(out/"untitled-goose-game-norsk-v0.2.1.zip","w",zipfile.ZIP_DEFLATED) as package:
         package.write(work/"Sprakvalg.pyz","Sprakvalg.pyz")
         package.write("LESMEG.md")
-        for name in ["LICENSE","LICENSES/CC0-1.0.txt","LICENSES/MIT.txt"]:
+        for name in ["LICENSE"]:
             package.write(repo/name,name)
