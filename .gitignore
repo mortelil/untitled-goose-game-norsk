@@ -1,0 +1,16 @@
+original/
+bygg/
+dist/
+*.json
+!bokmaal.json
+*.nb-bak
+*.bak
+*.log
+*.zip
+*.pyz
+*.key
+*.pem
+.env*
+__pycache__/
+*.save
+*.sav

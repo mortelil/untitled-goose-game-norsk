@@ -1,0 +1,18 @@
+Untitled Goose Game på bokmål • v0.1.0 • forhåndsversjon
+Steam-bygg 6172342, Python 3.9+. Ikke prøvespilt.
+
+Lukk spillet. Finn spillmappa via Steam og åpne
+Untitled_Data/StreamingAssets/StringTables
+Ta vare på en kopi av english.json og legg Gaas-nb.pyz ved siden av originalen.
+Åpne en terminal der og kjør kommandoen for ditt system.
+
+Windows
+py -3 Gaas-nb.pyz installer english.json
+
+Linux / SteamOS
+python3 Gaas-nb.pyz installer english.json
+
+Behold english.json.nb-bak. Velg engelsk i spillet og se etter «Begynn».
+For å angre, lukk spillet og bytt installer med avinstaller i kommandoen.
+Uoffisiell oversettelse uten garanti. Se LICENSE og
+https://github.com/mortelil/untitled-goose-game-norsk
