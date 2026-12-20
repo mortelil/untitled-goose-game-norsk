@@ -1,14 +1,15 @@
 # Felles installatør – Untitled Goose Game
 
-En felles Qt/PySide6-app og installasjonsmotor for Windows x64 og Linux x64. Spesifikke spillfiler, versjonskrav, Steam-ID og språkveiledning ligger i `bundle/game.json`. Brukergrensesnittet er identisk med Lil Gator Game v0.3.1. Motoren er gjenbrukt med en generell JSON-tabellgenerator; spillets adapter ligger i package.py.
+Spilladapteren bruker [Spill på norsk – felles installatør](https://github.com/mortelil/spill-pa-norsk-installer), låst til en bestemt commit som Git-submodul i `installer/shared`. Grensesnitt, motor, tester, avhengigheter og GUI-pakking vedlikeholdes der. Dette repoet beholder oversettelsen, spilltilpasningene og egne utgivelser.
 
 ## Bygg
 
 Bruk Python 3.12 og et virtuelt miljø:
 
 ```
+git submodule update --init --recursive
 python -m pip install -r installer/requirements.txt
-python -m unittest discover -s installer/tests -v
+python -m unittest discover -s installer/shared/tests -v
 python installer/package.py --build
 ```
 
@@ -18,8 +19,8 @@ Bygg Windows på Windows, Linux på Ubuntu 22.04 eller tilsvarende. GitHub Actio
 
 ## Ansvarsdeling
 
-- `core.py`: Steam-søk, spillkontroll, filplan, installasjon, kvittering og avinstallasjon. Ingen Qt-avhengighet.
-- `app.py`: felles norsk brukergrensesnitt, bakgrunnsarbeid og Proton-veiledning.
+- `shared/core.py`: Steam-søk, spillkontroll, filplan, installasjon, kvittering og avinstallasjon. Ingen Qt-avhengighet.
+- `shared/app.py`: felles norsk brukergrensesnitt, bakgrunnsarbeid og Proton-veiledning.
 - `package.py`: Goose-adapter, verifisering og pakking.
 - `inputs.lock.json`: eksakte offentlige byggeinnganger og hashverdier.
 
@@ -34,3 +35,9 @@ Vanlige skrivefeil rulles tilbake. Ved prosesskrasj/strømbrudd beholdes lås og
 Proton-valg kopieres av brukeren. Vi endrer ikke Steam-konfigurasjonen eller velger Proton-versjon automatisk. Ingen nedlasting eller automatisk selvoppdatering skjer ved kjøring. Last ned neste utgave for oppdatering.
 
 Se BRUK.md for brukerflyten og TESTRESULTATER.md for hva som faktisk er kontrollert.
+
+## Oppdatere fellesinstallatøren
+
+Hent og sjekk ut en testet tag eller commit i `installer/shared`. Commit submodulendringen i dette repoet og kjør Windows- og Linux-bygg før publisering. Ikke kopier fellesfiler inn i spillrepoet. Spillspesifikke endringer gjøres i adapteren og manifestet.
+
+`gui-kilder.zip` inkluderer både adapteren og den låste felleskoden med MIT-lisens. Den kan bygges uten Git-submoduler. Ved vanlig Git-kloning brukes `git clone --recurse-submodules`, eller kommandoen ovenfor.
