@@ -18,3 +18,13 @@ __pycache__/
 sprakvalg/lab/
 *.dll
 *.exe
+
+installer/inputs/
+installer/bundle/
+installer/build/
+installer/native/
+installer/*.spec
+!installer/*.json
+release/
+.venv/
+lab/
