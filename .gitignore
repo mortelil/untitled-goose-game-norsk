@@ -14,3 +14,7 @@ dist/
 __pycache__/
 *.save
 *.sav
+
+sprakvalg/lab/
+*.dll
+*.exe

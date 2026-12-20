@@ -1,26 +1,23 @@
 # 🇳🇴 Untitled Goose Game – Norsk oversettelse
 
-[Last ned forhåndsversjon v0.1.0](https://github.com/mortelil/untitled-goose-game-norsk/releases/tag/v0.1.0) og velg **untitled-goose-game-norsk-v0.1.0.zip**. Du får menyer, oppgaver, opplæring og rulletekst på bokmål. «Source code» er GitHubs arkiver for kildefiler.
+[Last ned v0.2.0 – ZIP med eget språkvalg](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.2.0/untitled-goose-game-norsk-v0.2.0.zip)
 
-## Før du begynner
+Velg **Norsk bokmål** direkte i spillets språkmeny. Du kan bytte tilbake til engelsk eller et av de 13 andre originalspråkene uten omstart. Menyer, oppgaver, opplæring og rulletekst er oversatt. Av 332 korrekturleste felt er 315 endret og 17 bevisst beholdt.
 
-Du trenger din egen Steam-utgave av spillet (Windows-bygg 6172342, app 837470) og [Python 3.9 eller nyere](https://www.python.org/downloads/). Samme ZIP brukes i Windows og på Linux med Proton, inkludert SteamOS og Steam Deck. Filbytte og tilbakeføring er testet på kopier i Linux. Windows, Steam Deck og selve spillet er ikke testet. Andre butikker, Mac og konsoller er ikke verifisert. Verktøyet stopper hvis språkfila avviker.
+På [utgivelsessiden for v0.2.0](https://github.com/mortelil/untitled-goose-game-norsk/releases/tag/v0.2.0) velger du **untitled-goose-game-norsk-v0.2.0.zip**. GitHubs «Source code» er for bidragsytere.
 
-Alle 332 felt er korrekturlest. 315 er oversatt og 17 beholdt, blant annet titler, navn, symboler og tre tomme felt. Tekstbredde, skrifttyper og knappevisning må fortsatt sjekkes i spillet.
+## Installasjon
 
-## Slik får du norsk tekst
+1. Du trenger Steam 1.1.4, bygg 6172342 for Windows x64 eller Proton, Python 3.9+ og BepInEx 5.4.23.2 x64. Lukk spillet. Finn spillmappa via **Manage → Browse local files** i Steam. Bruk skrivebordsmodus på Steam Deck.
+2. Ta en ekstra kopi av `Untitled_Data/StreamingAssets/StringTables/english.json`. Har du [den gamle patchen](https://github.com/mortelil/untitled-goose-game-norsk/releases/tag/v0.1.0), avinstaller den først. Den nye versjonen trenger original engelsk.
+3. Følg [veiledningen for BepInEx, installasjon og avinstallasjon](sprakvalg/LESMEG.md). ZIP-fila inneholder språktillegget. BepInEx installeres separat.
+4. Velg **Options → Language → Norsk bokmål**. Se etter «Begynn» og «Innstillinger».
 
-1. Lukk spillet. På Steam Deck bruker du skrivebordsmodus. Pakk ut hele ZIP-fila og behold mappa til avinstallasjon.
-2. Finn spillet i Steam-biblioteket. Bruk tannhjulet og velg **Manage → Browse local files** i engelsk Steam. Åpne `Untitled_Data/StreamingAssets/StringTables`. Ta en ekstra kopi av `english.json` utenfor spillmappa. La lagringsfilene ligge.
-3. Kopier `Gaas-nb.pyz` fra den utpakkede mappa inn ved siden av `english.json`. Åpne en terminal i denne mappa (i Windows kan du skrive `powershell` i adressefeltet i Filutforsker og trykke Enter).
-4. Kjør `py -3 Gaas-nb.pyz installer english.json` i Windows eller `python3 Gaas-nb.pyz installer english.json` på Linux. Behold sikkerhetskopien `english.json.nb-bak` som opprettes der.
-5. Start spillet. Velg engelsk hvis et annet språk er aktivt. Norsk bruker den engelske språkplassen. Se etter «Begynn» og «Innstillinger» i hovedmenyen.
+Avinstaller med pakken du brukte før du oppgraderer. Ta vare på den. Tillegget endrer ingen lagringsfiler. Hvis en spilloppdatering gjør filene inkompatible, vent på en ny versjon.
 
-## Tilbake til engelsk eller ny versjon
+## Hva er testet?
 
-Lukk spillet. Kjør samme kommando med `avinstaller` i stedet for `installer`. Den gamle patchen og sikkerhetskopien må passe sammen. Du kan deretter fjerne patchfila. Ved oppgradering avinstallerer du først med den gamle patchen og følger så trinnene med den nye. Verktøyet skriver bare til språkfila og sikkerhetskopien.
-
-Er teksten engelsk, sjekk språkvalg og at du brukte riktig spillmappe. En spilloppdatering kan erstatte språkfila. Prøv installasjonen på nytt hvis originalen fortsatt passer. Ved versjonsfeil må du vente på en kompatibel patch. Ikke kopier en gammel fil over en oppdatert utgave. Mangler sikkerhetskopien, kan Steam kontrollere og gjenopprette spillfiler under spillets egenskaper og installerte filer. Det kan også overskrive andre modifikasjoner.
+Dette er en forhåndsversjon. Alle 15 språk, omstart og avinstallasjon er testet i en isolert spillkopi under Wine fra Proton uten grafikk. Vanlig menybetjening, visuell plassering, Windows og fysisk Steam Deck gjenstår. Se [testene](sprakvalg/TEST.md).
 
 [Meld fra om manglende bokstaver eller andre feil](https://github.com/mortelil/untitled-goose-game-norsk/issues/new/choose) eller [foreslå en rettelse](CONTRIBUTING.md).
 

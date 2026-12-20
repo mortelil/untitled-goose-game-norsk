@@ -1,4 +1,4 @@
-Mortelil gir ut egen programkode (bygg.py, patch.py og koden i Gaas-nb.pyz)
+Mortelil gir ut egen Python- og C#-kode, inkludert koden i Gaas-nb.pyz, Sprakvalg.pyz og Bokmaal.dll,
 under MIT, se LICENSES/MIT.txt. For egne rettigheter i de norske tekstene
 (bokmaal.json og endringene i patchen) og dokumentasjonen gjelder CC0 1.0
 Universal, se LICENSES/CC0-1.0.txt. Dette gjelder bare rettigheter som
