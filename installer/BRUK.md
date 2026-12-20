@@ -1,8 +1,8 @@
-# Untitled Goose Game på norsk – grafisk installatør v0.3.0
+# Untitled Goose Game på norsk – grafisk installatør v0.3.1
 
 Vi anbefaler installatøren for å installere, oppdatere og fjerne norsk. BepInEx og oversettelsen følger med.
 
-[Last ned for Windows](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.0/untitled-goose-game-norsk-v0.3.0-windows-x64.zip) · [Last ned for Linux / Proton](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.0/untitled-goose-game-norsk-v0.3.0-linux-x64.tar.gz)
+[Last ned for Windows](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.1/untitled-goose-game-norsk-v0.3.1-windows-x64.zip) · [Last ned for Linux / Proton](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.1/untitled-goose-game-norsk-v0.3.1-linux-x64.tar.gz)
 
 Pakken er for Steam-bygg 6172342, Windows x64 og Windows-utgaven via Proton på Linux. Programmet installerer den samme språkmodden som v0.2.1. Vanlig spilløkt med grafikk på Windows og Steam Deck er ikke ferdig testet.
 

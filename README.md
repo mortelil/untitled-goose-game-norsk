@@ -1,8 +1,8 @@
 # Untitled Goose Game på norsk
 
-**Last ned installatøren (anbefalt): [Windows](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.0/untitled-goose-game-norsk-v0.3.0-windows-x64.zip) · [Linux / Proton](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.0/untitled-goose-game-norsk-v0.3.0-linux-x64.tar.gz)**
+**Last ned installatøren (anbefalt): [Windows](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.1/untitled-goose-game-norsk-v0.3.1-windows-x64.zip) · [Linux / Proton](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.1/untitled-goose-game-norsk-v0.3.1-linux-x64.tar.gz)**
 
-[Installasjonsveiledning](installer/BRUK.md) · [Kun oversettelsen](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.0/untitled-goose-game-norsk-v0.3.0-kun-oversettelsen.zip) · [Alle spill](https://github.com/mortelil/spill-pa-norsk)
+[Installasjonsveiledning](installer/BRUK.md) · [Kun oversettelsen](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.1/untitled-goose-game-norsk-v0.3.1-kun-oversettelsen.zip) · [Alle spill](https://github.com/mortelil/spill-pa-norsk)
 
 Lag ugagn med norsk oppgaveliste, opplæring og menyer. Du kan bytte språk uten omstart.
 
@@ -25,7 +25,7 @@ Linux-pakken krever glibc 2.35 eller nyere. Windows- og Linux-bygg og programopp
 
 ## Har du allerede BepInEx?
 
-Du kan bruke [ZIP-en med kun oversettelsen](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.0/untitled-goose-game-norsk-v0.3.0-kun-oversettelsen.zip) og følge [manuell installasjon](sprakvalg/LESMEG.md). Denne pakken inneholder ikke BepInEx eller den grafiske installatøren. Manuell installasjon krever Python 3.9 eller nyere.
+Du kan bruke [ZIP-en med kun oversettelsen](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.3.1/untitled-goose-game-norsk-v0.3.1-kun-oversettelsen.zip) og følge [manuell installasjon](sprakvalg/LESMEG.md). Denne pakken inneholder ikke BepInEx eller den grafiske installatøren. Manuell installasjon krever Python 3.9 eller nyere.
 
 ## Hjelp og bidrag
 
@@ -34,3 +34,5 @@ Du kan bruke [ZIP-en med kun oversettelsen](https://github.com/mortelil/untitled
 Uoffisiell fanoversettelse. [Rettigheter og ansvar](LICENSE)
 
 For utviklere: [bygging og arkitektur](installer/README.md) · [teststatus](installer/TESTRESULTATER.md).
+
+Installatøren vedlikeholdes i [Spill på norsk – felles installatør](https://github.com/mortelil/spill-pa-norsk-installer). Ferdige nedlastinger for dette spillet ligger i lenkene øverst.
